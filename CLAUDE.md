@@ -26,3 +26,11 @@ Options: `--step 2` (hours), `--live-lat/--live-lng/--live-tz` (where the person
 People are in `people.json` (add new birth data there). Output: natal chart, every transit contact with exact time and houses, stations, sign changes, New/Full Moons and eclipses, solar return, progressions, profection, Vedic chart and transits, Vimshottari periods (worked out from kerykeion's sidereal Moon, since kerykeion has no dasha function).
 
 Python 3.13 cannot build pyswisseph, which is why setup pins 3.11.
+
+## Reading method rules (Stefan, 19 Dec 2026)
+- Linked windows: events close in time act on each other and are written as ONE event with a combined conclusion (how each changes the other, then what it adds up to in real life). Fast planets within 2 days; anything with Jupiter/Saturn, a lunation or a station within 4 days; an eclipse or a slow-planet station within 7 days. `cluster.py` lists the windows from forecast.py output.
+- Layers: say when a window sits on a natal promise, a long arc, the Vedic period, a solar arc or a repeat of an earlier cycle (19-year eclipse repeat, prior Saturn passes). Agreement across techniques = higher confidence; say so.
+- Every event ends in a plain conclusion about real life. Complete sentences. Planet meanings stay consistent (Venus = love, pleasure and money; 7th/Descendant = the actual partner, personal or business).
+- Calendar months (December, January...), biggest events first, long arcs before the months.
+- Pressure scores are not happiness. Use areas.py (per life area + composite) for year comparisons, and calibrate against Stefan's real years.
+- Push back and stay objective; never just confirm what Stefan feels.
