@@ -1,0 +1,2637 @@
+{
+"Body and energy": {
+"2005": {
+"sup": 2.36,
+"tst": 1.85,
+"chg": 0.0,
+"why": [
+"Jupiter in house",
+"Sade Sati",
+"pluto soft Mars",
+"pluto soft Sun"
+]
+},
+"2006": {
+"sup": 2.44,
+"tst": 2.04,
+"chg": 0.83,
+"why": [
+"pluto soft Mars",
+"pluto soft Sun",
+"Sade Sati",
+"pluto hard ASC"
+]
+},
+"2007": {
+"sup": 2.62,
+"tst": 1.88,
+"chg": 1.5,
+"why": [
+"pluto hard ASC",
+"pluto soft Mars",
+"pluto soft Sun",
+"Sade Sati"
+]
+},
+"2008": {
+"sup": 1.76,
+"tst": 1.5,
+"chg": 1.91,
+"why": [
+"pluto hard ASC",
+"Sade Sati",
+"pluto soft Mars",
+"pluto soft Sun"
+]
+},
+"2009": {
+"sup": 2.5,
+"tst": 2.21,
+"chg": 2.33,
+"why": [
+"Sade Sati",
+"neptune conj Sun",
+"neptune soft Mars",
+"uranus hard ASC"
+]
+},
+"2010": {
+"sup": 2.18,
+"tst": 3.12,
+"chg": 2.76,
+"why": [
+"neptune soft Mars",
+"neptune conj Sun",
+"Sade Sati",
+"Saturn in house"
+]
+},
+"2011": {
+"sup": 1.13,
+"tst": 2.4,
+"chg": 1.5,
+"why": [
+"Sade Sati",
+"Saturn in house",
+"neptune soft Mars",
+"neptune conj Sun"
+]
+},
+"2012": {
+"sup": 0.95,
+"tst": 1.96,
+"chg": 0.2,
+"why": [
+"Saturn soft Sun",
+"Saturn hard Mars",
+"Sade Sati"
+]
+},
+"2013": {
+"sup": 0.43,
+"tst": 0.5,
+"chg": 0.0,
+"why": []
+},
+"2014": {
+"sup": 0.47,
+"tst": 0.61,
+"chg": 0.0,
+"why": [
+"Saturn hard Sun",
+"Saturn soft ASC"
+]
+},
+"2015": {
+"sup": 0.7,
+"tst": 0.43,
+"chg": 0.0,
+"why": [
+"Saturn soft ASC",
+"Saturn hard Sun"
+]
+},
+"2016": {
+"sup": 0.96,
+"tst": 0.0,
+"chg": 0.36,
+"why": [
+"Jupiter in house",
+"uranus soft Sun",
+"uranus conj Mars"
+]
+},
+"2017": {
+"sup": 3.07,
+"tst": 0.89,
+"chg": 1.12,
+"why": [
+"uranus soft Sun",
+"uranus conj Mars",
+"Saturn soft Mars",
+"Saturn soft Sun"
+]
+},
+"2018": {
+"sup": 0.81,
+"tst": 0.0,
+"chg": 0.73,
+"why": [
+"uranus conj Mars",
+"uranus soft Sun"
+]
+},
+"2019": {
+"sup": 1.2,
+"tst": 0.0,
+"chg": 0.21,
+"why": [
+"Jupiter soft Sun",
+"Jupiter soft Mars",
+"uranus conj Mars",
+"uranus soft Sun"
+]
+},
+"2020": {
+"sup": 2.67,
+"tst": 1.19,
+"chg": 0.65,
+"why": [
+"Saturn soft ASC",
+"Saturn hard Mars",
+"pluto hard Mars",
+"Jupiter hard Mars"
+]
+},
+"2021": {
+"sup": 2.67,
+"tst": 0.0,
+"chg": 1.5,
+"why": [
+"pluto hard Mars",
+"pluto soft ASC",
+"Jupiter soft Mars",
+"Jupiter conj Sun"
+]
+},
+"2022": {
+"sup": 2.44,
+"tst": 0.76,
+"chg": 1.62,
+"why": [
+"pluto soft ASC",
+"pluto hard Mars",
+"Jupiter hard ASC",
+"Saturn soft Mars"
+]
+},
+"2023": {
+"sup": 1.46,
+"tst": 0.53,
+"chg": 1.95,
+"why": [
+"pluto soft ASC",
+"pluto hard Mars",
+"neptune hard ASC",
+"Saturn soft Mars"
+]
+},
+"2024": {
+"sup": 1.39,
+"tst": 0.0,
+"chg": 2.54,
+"why": [
+"neptune hard ASC",
+"pluto soft ASC",
+"uranus hard Sun",
+"uranus soft ASC"
+]
+},
+"2025": {
+"sup": 1.35,
+"tst": 2.16,
+"chg": 1.7,
+"why": [
+"Ashtama Shani",
+"neptune hard ASC",
+"uranus soft ASC",
+"Saturn hard ASC"
+]
+},
+"2026": {
+"sup": 1.39,
+"tst": 1.83,
+"chg": 0.75,
+"why": [
+"Ashtama Shani",
+"uranus soft ASC",
+"uranus hard Sun",
+"neptune hard ASC"
+]
+},
+"2027": {
+"sup": 1.24,
+"tst": 1.74,
+"chg": 0.0,
+"why": [
+"Ashtama Shani",
+"Saturn soft Sun",
+"Saturn conj Mars",
+"Jupiter soft Mars"
+]
+},
+"2028": {
+"sup": 1.12,
+"tst": 0.53,
+"chg": 0.0,
+"why": [
+"Jupiter in house",
+"Jupiter conj ASC",
+"Ashtama Shani",
+"Saturn conj Mars"
+]
+},
+"2029": {
+"sup": 1.83,
+"tst": 0.99,
+"chg": 0.0,
+"why": [
+"Jupiter hard Mars",
+"Jupiter soft Sun",
+"Jupiter in house",
+"Saturn hard Sun"
+]
+},
+"2030": {
+"sup": 1.49,
+"tst": 0.22,
+"chg": 0.0,
+"why": [
+"Jupiter hard Sun",
+"Jupiter soft ASC",
+"Saturn soft ASC",
+"Saturn hard Sun"
+]
+},
+"2031": {
+"sup": 3.69,
+"tst": 0.0,
+"chg": 0.58,
+"why": [
+"uranus soft Sun",
+"uranus soft Mars",
+"Jupiter soft Mars",
+"Jupiter soft Sun"
+]
+},
+"2032": {
+"sup": 2.43,
+"tst": 0.27,
+"chg": 0.73,
+"why": [
+"uranus hard ASC",
+"uranus soft Mars",
+"uranus soft Sun",
+"Jupiter soft ASC"
+]
+},
+"2033": {
+"sup": 2.04,
+"tst": 0.43,
+"chg": 0.69,
+"why": [
+"uranus hard ASC",
+"uranus soft Mars",
+"uranus soft Sun",
+"Jupiter soft Mars"
+]
+},
+"2034": {
+"sup": 0.73,
+"tst": 0.99,
+"chg": 0.0,
+"why": [
+"Sade Sati",
+"Saturn hard Mars",
+"Saturn soft ASC"
+]
+},
+"2035": {
+"sup": 1.64,
+"tst": 1.88,
+"chg": 0.53,
+"why": [
+"Sade Sati",
+"neptune conj Mars",
+"neptune soft Sun",
+"Saturn soft ASC"
+]
+}
+},
+"Friends and circle": {
+"2005": {
+"sup": 0.81,
+"tst": 0.38,
+"chg": 0.24,
+"why": [
+"pluto soft Sun",
+"Saturn in house",
+"Saturn soft Moon",
+"pluto hard Moon"
+]
+},
+"2006": {
+"sup": 1.83,
+"tst": 1.33,
+"chg": 0.0,
+"why": [
+"Saturn in house",
+"pluto soft Sun",
+"Jupiter soft Moon",
+"Saturn hard Sun"
+]
+},
+"2007": {
+"sup": 1.86,
+"tst": 1.16,
+"chg": 0.73,
+"why": [
+"pluto soft Sun",
+"Saturn in house",
+"uranus hard Moon",
+"Jupiter hard Moon"
+]
+},
+"2008": {
+"sup": 1.22,
+"tst": 0.78,
+"chg": 1.5,
+"why": [
+"uranus hard Moon",
+"pluto soft Sun",
+"Jupiter soft Moon",
+"Saturn in house"
+]
+},
+"2009": {
+"sup": 0.61,
+"tst": 0.83,
+"chg": 1.62,
+"why": [
+"neptune conj Sun",
+"Saturn conj Moon",
+"Jupiter conj Sun",
+"uranus hard Moon"
+]
+},
+"2010": {
+"sup": 0.27,
+"tst": 0.0,
+"chg": 1.5,
+"why": [
+"neptune conj Sun"
+]
+},
+"2011": {
+"sup": 0.96,
+"tst": 0.0,
+"chg": 0.88,
+"why": [
+"neptune conj Sun",
+"Saturn soft Sun"
+]
+},
+"2012": {
+"sup": 1.03,
+"tst": 0.0,
+"chg": 0.12,
+"why": [
+"Saturn soft Sun"
+]
+},
+"2013": {
+"sup": 1.03,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"Jupiter soft Moon",
+"Saturn soft Moon"
+]
+},
+"2014": {
+"sup": 1.4,
+"tst": 0.28,
+"chg": 0.0,
+"why": [
+"Saturn soft Moon",
+"Jupiter in house",
+"Saturn hard Sun",
+"Jupiter soft Moon"
+]
+},
+"2015": {
+"sup": 1.39,
+"tst": 0.43,
+"chg": 0.0,
+"why": [
+"Jupiter in house",
+"Saturn hard Sun",
+"Jupiter conj Moon"
+]
+},
+"2016": {
+"sup": 1.27,
+"tst": 0.43,
+"chg": 0.0,
+"why": [
+"pluto soft Moon",
+"uranus soft Sun",
+"Jupiter conj Moon",
+"Saturn hard Moon"
+]
+},
+"2017": {
+"sup": 2.53,
+"tst": 0.39,
+"chg": 0.0,
+"why": [
+"pluto soft Moon",
+"uranus soft Sun",
+"Saturn soft Sun",
+"Saturn hard Moon"
+]
+},
+"2018": {
+"sup": 2.3,
+"tst": 0.0,
+"chg": 0.32,
+"why": [
+"pluto soft Moon",
+"uranus soft Sun",
+"Jupiter soft Moon",
+"neptune hard Moon"
+]
+},
+"2019": {
+"sup": 2.53,
+"tst": 0.0,
+"chg": 1.04,
+"why": [
+"neptune hard Moon",
+"pluto soft Moon",
+"Saturn soft Moon",
+"Jupiter hard Moon"
+]
+},
+"2020": {
+"sup": 0.84,
+"tst": 0.0,
+"chg": 1.5,
+"why": [
+"neptune hard Moon",
+"Jupiter soft Moon"
+]
+},
+"2021": {
+"sup": 0.7,
+"tst": 0.0,
+"chg": 0.93,
+"why": [
+"neptune hard Moon",
+"Jupiter conj Sun"
+]
+},
+"2022": {
+"sup": 0.69,
+"tst": 0.5,
+"chg": 0.21,
+"why": [
+"uranus soft Moon",
+"Saturn conj Sun",
+"neptune hard Moon"
+]
+},
+"2023": {
+"sup": 0.68,
+"tst": 0.27,
+"chg": 0.0,
+"why": [
+"uranus soft Moon",
+"Saturn conj Sun"
+]
+},
+"2024": {
+"sup": 1.31,
+"tst": 0.78,
+"chg": 0.92,
+"why": [
+"uranus hard Sun",
+"Saturn hard Moon",
+"Jupiter hard Moon",
+"uranus soft Moon"
+]
+},
+"2025": {
+"sup": 0.54,
+"tst": 0.32,
+"chg": 0.69,
+"why": [
+"uranus hard Sun",
+"Saturn hard Moon",
+"Jupiter soft Moon"
+]
+},
+"2026": {
+"sup": 1.85,
+"tst": 0.0,
+"chg": 0.46,
+"why": [
+"Jupiter in house",
+"uranus hard Sun",
+"Jupiter soft Moon",
+"Jupiter hard Sun"
+]
+},
+"2027": {
+"sup": 2.6,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"Jupiter in house",
+"Saturn soft Sun",
+"Jupiter hard Sun"
+]
+},
+"2028": {
+"sup": 1.45,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"Jupiter conj Moon",
+"Saturn soft Sun"
+]
+},
+"2029": {
+"sup": 1.08,
+"tst": 0.5,
+"chg": 0.71,
+"why": [
+"uranus hard Moon",
+"Jupiter soft Sun",
+"Saturn soft Moon",
+"Saturn hard Sun"
+]
+},
+"2030": {
+"sup": 1.7,
+"tst": 0.22,
+"chg": 0.65,
+"why": [
+"uranus hard Moon",
+"Jupiter hard Sun",
+"Jupiter soft Moon",
+"Saturn soft Moon"
+]
+},
+"2031": {
+"sup": 2.14,
+"tst": 0.67,
+"chg": 0.62,
+"why": [
+"uranus soft Sun",
+"Jupiter soft Sun",
+"uranus hard Moon",
+"Jupiter hard Moon"
+]
+},
+"2032": {
+"sup": 0.7,
+"tst": 0.65,
+"chg": 0.0,
+"why": [
+"uranus soft Sun",
+"Saturn hard Moon",
+"Saturn soft Sun"
+]
+},
+"2033": {
+"sup": 1.3,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"uranus soft Sun",
+"Saturn soft Moon",
+"Jupiter conj Sun"
+]
+},
+"2034": {
+"sup": 0.36,
+"tst": 0.19,
+"chg": 0.0,
+"why": [
+"Saturn soft Moon",
+"Saturn in house"
+]
+},
+"2035": {
+"sup": 1.05,
+"tst": 0.51,
+"chg": 0.0,
+"why": [
+"Saturn in house",
+"neptune soft Sun",
+"Jupiter soft Moon"
+]
+}
+},
+"Home and family": {
+"2005": {
+"sup": 1.54,
+"tst": 0.0,
+"chg": 0.24,
+"why": [
+"uranus soft Venus",
+"Jupiter hard Venus",
+"Saturn soft Moon",
+"pluto hard Moon"
+]
+},
+"2006": {
+"sup": 2.83,
+"tst": 0.0,
+"chg": 1.04,
+"why": [
+"uranus soft Venus",
+"pluto conj IC",
+"Jupiter soft Venus",
+"Jupiter soft Moon"
+]
+},
+"2007": {
+"sup": 1.7,
+"tst": 0.0,
+"chg": 2.23,
+"why": [
+"pluto conj IC",
+"uranus hard Moon",
+"uranus soft Venus",
+"Jupiter hard Moon"
+]
+},
+"2008": {
+"sup": 3.04,
+"tst": 0.49,
+"chg": 2.27,
+"why": [
+"Jupiter in house",
+"pluto conj IC",
+"uranus hard Moon",
+"Jupiter soft Moon"
+]
+},
+"2009": {
+"sup": 1.14,
+"tst": 1.17,
+"chg": 1.08,
+"why": [
+"neptune soft IC",
+"Saturn conj Moon",
+"uranus hard IC",
+"Jupiter soft IC"
+]
+},
+"2010": {
+"sup": 2.0,
+"tst": 1.03,
+"chg": 1.3,
+"why": [
+"neptune soft IC",
+"uranus hard IC",
+"Saturn hard IC",
+"Jupiter hard IC"
+]
+},
+"2011": {
+"sup": 2.38,
+"tst": 0.89,
+"chg": 0.54,
+"why": [
+"neptune soft IC",
+"Saturn hard Venus",
+"uranus hard IC",
+"Jupiter soft Venus"
+]
+},
+"2012": {
+"sup": 1.38,
+"tst": 0.0,
+"chg": 0.45,
+"why": [
+"Saturn soft IC",
+"neptune soft IC",
+"pluto conj Venus"
+]
+},
+"2013": {
+"sup": 1.62,
+"tst": 0.0,
+"chg": 2.23,
+"why": [
+"pluto conj Venus",
+"uranus hard Venus",
+"Saturn soft Venus",
+"Jupiter soft Moon"
+]
+},
+"2014": {
+"sup": 1.69,
+"tst": 0.0,
+"chg": 2.42,
+"why": [
+"pluto conj Venus",
+"uranus hard Venus",
+"Saturn soft Moon",
+"Jupiter hard Venus"
+]
+},
+"2015": {
+"sup": 1.59,
+"tst": 0.0,
+"chg": 1.46,
+"why": [
+"pluto conj Venus",
+"neptune soft Venus",
+"uranus hard Venus",
+"Jupiter conj Moon"
+]
+},
+"2016": {
+"sup": 3.43,
+"tst": 0.43,
+"chg": 0.2,
+"why": [
+"neptune soft Venus",
+"pluto soft Moon",
+"Jupiter conj Moon",
+"Saturn hard Moon"
+]
+},
+"2017": {
+"sup": 3.4,
+"tst": 1.53,
+"chg": 0.0,
+"why": [
+"pluto soft Moon",
+"neptune soft Venus",
+"uranus soft IC",
+"Saturn conj IC"
+]
+},
+"2018": {
+"sup": 3.14,
+"tst": 1.22,
+"chg": 0.32,
+"why": [
+"Saturn in house",
+"pluto soft Moon",
+"neptune soft Venus",
+"uranus soft IC"
+]
+},
+"2019": {
+"sup": 2.58,
+"tst": 1.56,
+"chg": 1.04,
+"why": [
+"Saturn in house",
+"neptune hard Moon",
+"pluto soft Moon",
+"Saturn soft Moon"
+]
+},
+"2020": {
+"sup": 2.8,
+"tst": 1.0,
+"chg": 1.5,
+"why": [
+"Jupiter in house",
+"Saturn in house",
+"neptune hard Moon",
+"Jupiter soft Moon"
+]
+},
+"2021": {
+"sup": 1.5,
+"tst": 0.05,
+"chg": 0.93,
+"why": [
+"uranus soft Venus",
+"neptune hard Moon",
+"Jupiter soft IC"
+]
+},
+"2022": {
+"sup": 1.83,
+"tst": 0.0,
+"chg": 0.58,
+"why": [
+"uranus soft Moon",
+"uranus soft Venus",
+"Jupiter hard IC",
+"neptune hard IC"
+]
+},
+"2023": {
+"sup": 1.7,
+"tst": 0.0,
+"chg": 1.22,
+"why": [
+"neptune hard IC",
+"uranus soft Moon",
+"Jupiter soft Venus",
+"Saturn soft IC"
+]
+},
+"2024": {
+"sup": 1.78,
+"tst": 0.78,
+"chg": 1.5,
+"why": [
+"neptune hard IC",
+"Saturn soft Venus",
+"Saturn hard Moon",
+"Jupiter hard Moon"
+]
+},
+"2025": {
+"sup": 0.78,
+"tst": 1.41,
+"chg": 0.89,
+"why": [
+"neptune hard IC",
+"Saturn hard IC",
+"Saturn hard Moon",
+"Jupiter soft Moon"
+]
+},
+"2026": {
+"sup": 0.78,
+"tst": 1.33,
+"chg": 0.21,
+"why": [
+"Saturn hard Venus",
+"Jupiter soft Moon",
+"Saturn hard IC",
+"neptune hard IC"
+]
+},
+"2027": {
+"sup": 1.59,
+"tst": 0.32,
+"chg": 0.0,
+"why": [
+"Saturn soft IC",
+"Jupiter soft IC",
+"Saturn hard Venus"
+]
+},
+"2028": {
+"sup": 2.29,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"Jupiter conj Moon",
+"Saturn soft Venus",
+"Jupiter hard IC",
+"Saturn soft IC"
+]
+},
+"2029": {
+"sup": 1.35,
+"tst": 0.0,
+"chg": 1.5,
+"why": [
+"neptune hard Venus",
+"uranus hard Moon",
+"Jupiter soft IC",
+"Saturn soft Moon"
+]
+},
+"2030": {
+"sup": 2.7,
+"tst": 0.0,
+"chg": 1.99,
+"why": [
+"neptune hard Venus",
+"uranus hard Moon",
+"Jupiter soft Moon",
+"Saturn soft Moon"
+]
+},
+"2031": {
+"sup": 3.61,
+"tst": 0.67,
+"chg": 2.38,
+"why": [
+"neptune hard Venus",
+"uranus hard IC",
+"uranus hard Moon",
+"Jupiter conj IC"
+]
+},
+"2032": {
+"sup": 2.86,
+"tst": 0.92,
+"chg": 1.01,
+"why": [
+"Jupiter in house",
+"uranus hard IC",
+"Saturn hard Moon",
+"neptune hard Venus"
+]
+},
+"2033": {
+"sup": 2.03,
+"tst": 0.59,
+"chg": 0.65,
+"why": [
+"uranus hard IC",
+"Saturn soft Moon",
+"Jupiter soft IC",
+"Saturn hard IC"
+]
+},
+"2034": {
+"sup": 2.31,
+"tst": 0.33,
+"chg": 0.54,
+"why": [
+"uranus hard Venus",
+"Jupiter hard Venus",
+"Saturn soft Moon",
+"Saturn hard Venus"
+]
+},
+"2035": {
+"sup": 2.35,
+"tst": 0.0,
+"chg": 0.85,
+"why": [
+"uranus hard Venus",
+"Jupiter soft Moon",
+"Jupiter soft Venus"
+]
+}
+},
+"Inner life": {
+"2005": {
+"sup": 1.49,
+"tst": 1.47,
+"chg": 0.24,
+"why": [
+"uranus soft Neptune",
+"Sade Sati",
+"Saturn soft Moon",
+"Jupiter hard Neptune"
+]
+},
+"2006": {
+"sup": 1.14,
+"tst": 1.71,
+"chg": 0.0,
+"why": [
+"Sade Sati",
+"Jupiter soft Moon",
+"Jupiter soft Neptune",
+"uranus soft Neptune"
+]
+},
+"2007": {
+"sup": 0.92,
+"tst": 1.72,
+"chg": 0.73,
+"why": [
+"Sade Sati",
+"uranus hard Moon",
+"Jupiter hard Moon",
+"Saturn in house"
+]
+},
+"2008": {
+"sup": 1.24,
+"tst": 2.69,
+"chg": 1.09,
+"why": [
+"Sade Sati",
+"uranus hard Moon",
+"Saturn in house",
+"Jupiter soft Moon"
+]
+},
+"2009": {
+"sup": 0.1,
+"tst": 3.38,
+"chg": 0.25,
+"why": [
+"Sade Sati",
+"Saturn in house",
+"Saturn conj Moon",
+"uranus hard Moon"
+]
+},
+"2010": {
+"sup": 1.07,
+"tst": 2.12,
+"chg": 0.73,
+"why": [
+"Sade Sati",
+"pluto conj Neptune",
+"Saturn hard Neptune",
+"Saturn in house"
+]
+},
+"2011": {
+"sup": 1.07,
+"tst": 1.35,
+"chg": 1.75,
+"why": [
+"pluto conj Neptune",
+"Sade Sati",
+"Jupiter soft Neptune",
+"uranus hard Neptune"
+]
+},
+"2012": {
+"sup": 1.05,
+"tst": 0.82,
+"chg": 2.68,
+"why": [
+"pluto conj Neptune",
+"uranus hard Neptune",
+"Sade Sati",
+"Saturn soft Neptune"
+]
+},
+"2013": {
+"sup": 2.24,
+"tst": 0.5,
+"chg": 1.62,
+"why": [
+"uranus hard Neptune",
+"Saturn soft Neptune",
+"pluto conj Neptune",
+"neptune soft Neptune"
+]
+},
+"2014": {
+"sup": 1.69,
+"tst": 0.33,
+"chg": 0.21,
+"why": [
+"neptune soft Neptune",
+"Saturn soft Moon",
+"uranus hard Neptune",
+"Jupiter soft Moon"
+]
+},
+"2015": {
+"sup": 1.86,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"neptune soft Neptune",
+"Jupiter in house",
+"Jupiter conj Moon"
+]
+},
+"2016": {
+"sup": 2.65,
+"tst": 0.43,
+"chg": 0.0,
+"why": [
+"Jupiter in house",
+"neptune soft Neptune",
+"pluto soft Moon",
+"Jupiter conj Moon"
+]
+},
+"2017": {
+"sup": 1.19,
+"tst": 0.39,
+"chg": 0.0,
+"why": [
+"pluto soft Moon",
+"Saturn hard Moon"
+]
+},
+"2018": {
+"sup": 1.65,
+"tst": 1.24,
+"chg": 0.32,
+"why": [
+"pluto soft Moon",
+"Saturn conj Neptune",
+"Jupiter soft Moon",
+"neptune hard Moon"
+]
+},
+"2019": {
+"sup": 2.47,
+"tst": 0.0,
+"chg": 1.04,
+"why": [
+"neptune hard Moon",
+"pluto soft Moon",
+"Saturn soft Moon",
+"uranus soft Neptune"
+]
+},
+"2020": {
+"sup": 1.54,
+"tst": 0.0,
+"chg": 1.5,
+"why": [
+"neptune hard Moon",
+"uranus soft Neptune",
+"Jupiter soft Moon"
+]
+},
+"2021": {
+"sup": 0.3,
+"tst": 0.0,
+"chg": 0.93,
+"why": [
+"neptune hard Moon",
+"uranus soft Neptune"
+]
+},
+"2022": {
+"sup": 1.47,
+"tst": 0.26,
+"chg": 0.21,
+"why": [
+"uranus soft Moon",
+"Jupiter hard Neptune",
+"neptune hard Moon"
+]
+},
+"2023": {
+"sup": 1.85,
+"tst": 0.26,
+"chg": 0.0,
+"why": [
+"uranus soft Moon",
+"Saturn soft Neptune",
+"Jupiter soft Neptune"
+]
+},
+"2024": {
+"sup": 2.83,
+"tst": 0.78,
+"chg": 0.0,
+"why": [
+"Saturn hard Moon",
+"Jupiter hard Moon",
+"uranus soft Moon",
+"Jupiter soft Neptune"
+]
+},
+"2025": {
+"sup": 1.67,
+"tst": 1.46,
+"chg": 0.0,
+"why": [
+"Ashtama Shani",
+"Saturn hard Moon",
+"Jupiter soft Moon"
+]
+},
+"2026": {
+"sup": 1.25,
+"tst": 2.17,
+"chg": 0.21,
+"why": [
+"Ashtama Shani",
+"Saturn hard Neptune",
+"Jupiter soft Moon",
+"neptune hard Neptune"
+]
+},
+"2027": {
+"sup": 1.22,
+"tst": 1.15,
+"chg": 0.93,
+"why": [
+"Ashtama Shani",
+"neptune hard Neptune",
+"Jupiter in house",
+"Saturn hard Neptune"
+]
+},
+"2028": {
+"sup": 2.07,
+"tst": 0.26,
+"chg": 1.42,
+"why": [
+"neptune hard Neptune",
+"Jupiter in house",
+"Saturn soft Neptune",
+"Jupiter conj Moon"
+]
+},
+"2029": {
+"sup": 0.83,
+"tst": 0.49,
+"chg": 1.71,
+"why": [
+"neptune hard Neptune",
+"uranus hard Moon",
+"Saturn soft Moon",
+"Saturn soft Neptune"
+]
+},
+"2030": {
+"sup": 0.95,
+"tst": 0.0,
+"chg": 0.97,
+"why": [
+"uranus hard Moon",
+"Jupiter soft Moon",
+"Saturn soft Moon",
+"neptune hard Neptune"
+]
+},
+"2031": {
+"sup": 0.78,
+"tst": 0.67,
+"chg": 0.62,
+"why": [
+"uranus hard Moon",
+"Jupiter hard Moon",
+"Saturn hard Moon"
+]
+},
+"2032": {
+"sup": 0.16,
+"tst": 1.3,
+"chg": 0.0,
+"why": [
+"Saturn hard Moon",
+"Saturn hard Neptune"
+]
+},
+"2033": {
+"sup": 0.92,
+"tst": 0.27,
+"chg": 0.57,
+"why": [
+"uranus hard Neptune",
+"Saturn soft Moon",
+"Jupiter soft Neptune",
+"Saturn hard Neptune"
+]
+},
+"2034": {
+"sup": 1.08,
+"tst": 0.71,
+"chg": 0.71,
+"why": [
+"uranus hard Neptune",
+"Sade Sati",
+"Jupiter hard Neptune",
+"Saturn soft Moon"
+]
+},
+"2035": {
+"sup": 0.97,
+"tst": 1.5,
+"chg": 0.73,
+"why": [
+"Sade Sati",
+"uranus hard Neptune",
+"Jupiter soft Moon",
+"Jupiter hard Neptune"
+]
+}
+},
+"Joy and creativity": {
+"2005": {
+"sup": 1.7,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"pluto soft Sun",
+"uranus soft Venus",
+"Jupiter hard Venus"
+]
+},
+"2006": {
+"sup": 2.81,
+"tst": 0.33,
+"chg": 0.0,
+"why": [
+"pluto soft Sun",
+"uranus soft Venus",
+"Jupiter soft Venus",
+"Saturn hard Sun"
+]
+},
+"2007": {
+"sup": 2.0,
+"tst": 0.38,
+"chg": 0.0,
+"why": [
+"pluto soft Sun",
+"uranus soft Venus",
+"Saturn hard Sun"
+]
+},
+"2008": {
+"sup": 1.48,
+"tst": 0.0,
+"chg": 0.41,
+"why": [
+"pluto soft Sun",
+"Jupiter conj Venus",
+"neptune conj Sun",
+"Saturn soft Venus"
+]
+},
+"2009": {
+"sup": 2.22,
+"tst": 0.0,
+"chg": 1.38,
+"why": [
+"Jupiter in house",
+"neptune conj Sun",
+"Jupiter conj Sun"
+]
+},
+"2010": {
+"sup": 1.18,
+"tst": 0.32,
+"chg": 1.5,
+"why": [
+"neptune conj Sun",
+"Saturn hard Venus",
+"Jupiter in house"
+]
+},
+"2011": {
+"sup": 0.77,
+"tst": 0.89,
+"chg": 0.88,
+"why": [
+"neptune conj Sun",
+"Saturn hard Venus",
+"Jupiter soft Venus",
+"Saturn soft Sun"
+]
+},
+"2012": {
+"sup": 0.86,
+"tst": 0.0,
+"chg": 0.53,
+"why": [
+"Saturn soft Sun",
+"pluto conj Venus"
+]
+},
+"2013": {
+"sup": 0.76,
+"tst": 0.0,
+"chg": 2.23,
+"why": [
+"pluto conj Venus",
+"uranus hard Venus",
+"Saturn soft Venus"
+]
+},
+"2014": {
+"sup": 0.67,
+"tst": 0.28,
+"chg": 2.42,
+"why": [
+"pluto conj Venus",
+"uranus hard Venus",
+"Jupiter hard Venus",
+"Saturn hard Sun"
+]
+},
+"2015": {
+"sup": 0.62,
+"tst": 0.43,
+"chg": 1.46,
+"why": [
+"pluto conj Venus",
+"neptune soft Venus",
+"uranus hard Venus",
+"Saturn hard Sun"
+]
+},
+"2016": {
+"sup": 1.78,
+"tst": 0.0,
+"chg": 0.2,
+"why": [
+"neptune soft Venus",
+"uranus soft Sun",
+"Jupiter soft Venus",
+"pluto conj Venus"
+]
+},
+"2017": {
+"sup": 3.79,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"neptune soft Venus",
+"uranus soft Sun",
+"Saturn soft Sun",
+"Jupiter hard Venus"
+]
+},
+"2018": {
+"sup": 2.34,
+"tst": 0.22,
+"chg": 0.0,
+"why": [
+"neptune soft Venus",
+"uranus soft Sun",
+"Jupiter soft Venus",
+"Saturn conj Venus"
+]
+},
+"2019": {
+"sup": 1.35,
+"tst": 0.56,
+"chg": 0.0,
+"why": [
+"Saturn conj Venus",
+"Jupiter soft Sun",
+"uranus soft Sun"
+]
+},
+"2020": {
+"sup": 0.46,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"uranus soft Venus"
+]
+},
+"2021": {
+"sup": 2.92,
+"tst": 0.95,
+"chg": 0.0,
+"why": [
+"Jupiter in house",
+"Saturn in house",
+"uranus soft Venus",
+"Jupiter conj Sun"
+]
+},
+"2022": {
+"sup": 0.51,
+"tst": 1.5,
+"chg": 0.0,
+"why": [
+"Saturn in house",
+"uranus soft Venus",
+"Saturn conj Sun"
+]
+},
+"2023": {
+"sup": 1.31,
+"tst": 0.95,
+"chg": 0.0,
+"why": [
+"Saturn in house",
+"Jupiter soft Venus",
+"Saturn conj Sun"
+]
+},
+"2024": {
+"sup": 1.56,
+"tst": 0.03,
+"chg": 0.92,
+"why": [
+"uranus hard Sun",
+"Saturn soft Venus",
+"Jupiter soft Venus"
+]
+},
+"2025": {
+"sup": 1.05,
+"tst": 0.0,
+"chg": 0.69,
+"why": [
+"uranus hard Sun"
+]
+},
+"2026": {
+"sup": 0.73,
+"tst": 1.06,
+"chg": 0.46,
+"why": [
+"Saturn hard Venus",
+"uranus hard Sun",
+"Jupiter hard Sun"
+]
+},
+"2027": {
+"sup": 0.92,
+"tst": 0.32,
+"chg": 0.0,
+"why": [
+"Saturn soft Sun",
+"Jupiter hard Sun",
+"Saturn hard Venus"
+]
+},
+"2028": {
+"sup": 0.65,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"Saturn soft Venus",
+"Saturn soft Sun"
+]
+},
+"2029": {
+"sup": 0.94,
+"tst": 0.5,
+"chg": 0.79,
+"why": [
+"neptune hard Venus",
+"Jupiter soft Sun",
+"Saturn hard Sun",
+"Saturn soft Venus"
+]
+},
+"2030": {
+"sup": 0.76,
+"tst": 0.22,
+"chg": 1.34,
+"why": [
+"neptune hard Venus",
+"Jupiter hard Sun",
+"Saturn hard Sun"
+]
+},
+"2031": {
+"sup": 1.47,
+"tst": 0.0,
+"chg": 1.08,
+"why": [
+"neptune hard Venus",
+"uranus soft Sun",
+"Jupiter soft Sun"
+]
+},
+"2032": {
+"sup": 1.41,
+"tst": 0.0,
+"chg": 0.41,
+"why": [
+"uranus soft Sun",
+"neptune hard Venus",
+"Saturn soft Sun"
+]
+},
+"2033": {
+"sup": 2.76,
+"tst": 0.27,
+"chg": 0.0,
+"why": [
+"Jupiter in house",
+"uranus soft Sun",
+"Jupiter conj Sun",
+"Saturn hard Venus"
+]
+},
+"2034": {
+"sup": 1.26,
+"tst": 0.33,
+"chg": 0.54,
+"why": [
+"uranus hard Venus",
+"Jupiter hard Venus",
+"Saturn hard Venus"
+]
+},
+"2035": {
+"sup": 1.05,
+"tst": 0.0,
+"chg": 0.85,
+"why": [
+"uranus hard Venus",
+"neptune soft Sun",
+"Jupiter soft Venus"
+]
+}
+},
+"Love and partners": {
+"2005": {
+"sup": 2.68,
+"tst": 0.0,
+"chg": 0.69,
+"why": [
+"pluto hard Jupiter",
+"uranus soft Venus",
+"neptune soft Node",
+"Jupiter hard Venus"
+]
+},
+"2006": {
+"sup": 2.52,
+"tst": 0.0,
+"chg": 2.33,
+"why": [
+"pluto hard Jupiter",
+"uranus soft Venus",
+"pluto hard DSC",
+"Jupiter soft Venus"
+]
+},
+"2007": {
+"sup": 1.64,
+"tst": 0.0,
+"chg": 3.0,
+"why": [
+"pluto hard DSC",
+"pluto hard Jupiter",
+"Jupiter soft Node",
+"uranus soft Venus"
+]
+},
+"2008": {
+"sup": 1.59,
+"tst": 0.0,
+"chg": 2.11,
+"why": [
+"pluto hard DSC",
+"pluto hard Jupiter",
+"Jupiter conj Venus",
+"Jupiter hard Node"
+]
+},
+"2009": {
+"sup": 1.12,
+"tst": 0.56,
+"chg": 1.79,
+"why": [
+"uranus conj Jupiter",
+"uranus conj DSC",
+"pluto hard DSC",
+"Saturn hard Jupiter"
+]
+},
+"2010": {
+"sup": 2.78,
+"tst": 1.89,
+"chg": 2.27,
+"why": [
+"uranus conj DSC",
+"uranus conj Jupiter",
+"Saturn hard DSC",
+"Jupiter conj Jupiter"
+]
+},
+"2011": {
+"sup": 1.37,
+"tst": 1.78,
+"chg": 0.88,
+"why": [
+"Saturn hard Venus",
+"Saturn hard Node",
+"uranus conj DSC",
+"Jupiter in house"
+]
+},
+"2012": {
+"sup": 0.92,
+"tst": 0.0,
+"chg": 0.77,
+"why": [
+"pluto conj Venus",
+"Jupiter soft Node",
+"pluto hard Node"
+]
+},
+"2013": {
+"sup": 1.24,
+"tst": 0.0,
+"chg": 4.34,
+"why": [
+"pluto conj Venus",
+"pluto hard Node",
+"uranus hard Venus",
+"uranus conj Node"
+]
+},
+"2014": {
+"sup": 2.36,
+"tst": 0.0,
+"chg": 4.83,
+"why": [
+"pluto conj Venus",
+"pluto hard Node",
+"uranus hard Venus",
+"uranus conj Node"
+]
+},
+"2015": {
+"sup": 2.34,
+"tst": 0.0,
+"chg": 3.0,
+"why": [
+"pluto hard Node",
+"pluto conj Venus",
+"Saturn soft DSC",
+"neptune soft Venus"
+]
+},
+"2016": {
+"sup": 3.4,
+"tst": 0.0,
+"chg": 0.49,
+"why": [
+"neptune soft Venus",
+"Saturn soft Node",
+"Jupiter soft Venus",
+"pluto hard Node"
+]
+},
+"2017": {
+"sup": 1.99,
+"tst": 2.06,
+"chg": 0.0,
+"why": [
+"neptune soft Venus",
+"Saturn hard Jupiter",
+"Saturn hard DSC",
+"Jupiter hard Venus"
+]
+},
+"2018": {
+"sup": 1.38,
+"tst": 0.32,
+"chg": 0.0,
+"why": [
+"neptune soft Venus",
+"Jupiter soft Venus",
+"Saturn conj Venus"
+]
+},
+"2019": {
+"sup": 0.97,
+"tst": 1.22,
+"chg": 0.0,
+"why": [
+"Saturn hard Node",
+"Saturn conj Venus",
+"Jupiter hard Jupiter",
+"Jupiter soft Node"
+]
+},
+"2020": {
+"sup": 3.59,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"Saturn soft DSC",
+"Saturn soft Jupiter",
+"pluto soft Jupiter",
+"Jupiter soft Jupiter"
+]
+},
+"2021": {
+"sup": 3.62,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"pluto soft Jupiter",
+"uranus soft Venus",
+"pluto soft DSC",
+"Saturn soft Node"
+]
+},
+"2022": {
+"sup": 4.49,
+"tst": 0.0,
+"chg": 0.88,
+"why": [
+"pluto soft DSC",
+"pluto soft Jupiter",
+"Jupiter in house",
+"neptune conj Jupiter"
+]
+},
+"2023": {
+"sup": 3.31,
+"tst": 0.0,
+"chg": 2.27,
+"why": [
+"pluto soft DSC",
+"neptune conj Jupiter",
+"pluto soft Jupiter",
+"neptune conj DSC"
+]
+},
+"2024": {
+"sup": 3.61,
+"tst": 0.0,
+"chg": 2.62,
+"why": [
+"neptune conj DSC",
+"neptune conj Jupiter",
+"pluto soft DSC",
+"uranus soft Jupiter"
+]
+},
+"2025": {
+"sup": 3.24,
+"tst": 2.32,
+"chg": 1.54,
+"why": [
+"neptune conj DSC",
+"uranus soft DSC",
+"Saturn conj DSC",
+"uranus soft Jupiter"
+]
+},
+"2026": {
+"sup": 1.7,
+"tst": 3.58,
+"chg": 0.29,
+"why": [
+"Saturn in house",
+"Saturn hard Venus",
+"Saturn conj Node",
+"uranus soft DSC"
+]
+},
+"2027": {
+"sup": 0.78,
+"tst": 1.14,
+"chg": 0.0,
+"why": [
+"Saturn in house",
+"uranus soft Node",
+"Saturn hard Venus",
+"Saturn conj Node"
+]
+},
+"2028": {
+"sup": 2.16,
+"tst": 0.08,
+"chg": 0.0,
+"why": [
+"uranus soft Node",
+"Saturn soft Venus",
+"Jupiter hard Jupiter",
+"Jupiter hard DSC"
+]
+},
+"2029": {
+"sup": 1.49,
+"tst": 0.0,
+"chg": 1.58,
+"why": [
+"neptune hard Venus",
+"neptune conj Node",
+"uranus soft Node",
+"pluto soft Node"
+]
+},
+"2030": {
+"sup": 4.75,
+"tst": 0.0,
+"chg": 2.64,
+"why": [
+"pluto soft Node",
+"neptune hard Venus",
+"neptune conj Node",
+"Jupiter soft Jupiter"
+]
+},
+"2031": {
+"sup": 4.61,
+"tst": 0.0,
+"chg": 3.62,
+"why": [
+"pluto soft Node",
+"neptune conj Node",
+"neptune hard Venus",
+"uranus hard Jupiter"
+]
+},
+"2032": {
+"sup": 3.8,
+"tst": 0.54,
+"chg": 2.35,
+"why": [
+"pluto soft Node",
+"uranus hard DSC",
+"uranus hard Jupiter",
+"neptune conj Node"
+]
+},
+"2033": {
+"sup": 2.17,
+"tst": 0.97,
+"chg": 1.3,
+"why": [
+"uranus hard DSC",
+"pluto soft Node",
+"uranus hard Jupiter",
+"Saturn hard DSC"
+]
+},
+"2034": {
+"sup": 4.03,
+"tst": 0.67,
+"chg": 1.0,
+"why": [
+"Jupiter in house",
+"uranus hard Venus",
+"Jupiter hard Venus",
+"Jupiter conj Node"
+]
+},
+"2035": {
+"sup": 2.77,
+"tst": 0.0,
+"chg": 1.7,
+"why": [
+"uranus hard Venus",
+"uranus hard Node",
+"Saturn soft DSC",
+"Jupiter in house"
+]
+}
+},
+"Money": {
+"2005": {
+"sup": 3.03,
+"tst": 0.97,
+"chg": 0.0,
+"why": [
+"uranus soft Pluto",
+"pluto soft Mars",
+"uranus soft Venus",
+"Jupiter hard Venus"
+]
+},
+"2006": {
+"sup": 5.24,
+"tst": 0.5,
+"chg": 0.0,
+"why": [
+"pluto soft Mars",
+"uranus soft Venus",
+"Jupiter in house",
+"uranus soft Pluto"
+]
+},
+"2007": {
+"sup": 1.95,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"pluto soft Mars",
+"uranus soft Venus",
+"Saturn soft Mars",
+"Saturn soft Pluto"
+]
+},
+"2008": {
+"sup": 2.16,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"pluto soft Mars",
+"Jupiter conj Venus",
+"neptune soft Mars",
+"Saturn soft Pluto"
+]
+},
+"2009": {
+"sup": 1.85,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"neptune soft Mars",
+"Jupiter soft Mars"
+]
+},
+"2010": {
+"sup": 2.18,
+"tst": 0.32,
+"chg": 0.0,
+"why": [
+"neptune soft Mars",
+"Saturn hard Venus"
+]
+},
+"2011": {
+"sup": 2.99,
+"tst": 1.28,
+"chg": 0.0,
+"why": [
+"neptune soft Mars",
+"Saturn hard Venus",
+"pluto soft Pluto",
+"Jupiter hard Pluto"
+]
+},
+"2012": {
+"sup": 1.59,
+"tst": 2.3,
+"chg": 0.41,
+"why": [
+"Saturn in house",
+"pluto soft Pluto",
+"Saturn hard Mars",
+"pluto conj Venus"
+]
+},
+"2013": {
+"sup": 1.92,
+"tst": 2.08,
+"chg": 2.23,
+"why": [
+"Saturn in house",
+"pluto soft Pluto",
+"pluto conj Venus",
+"uranus hard Venus"
+]
+},
+"2014": {
+"sup": 2.44,
+"tst": 0.56,
+"chg": 2.42,
+"why": [
+"pluto conj Venus",
+"pluto soft Pluto",
+"uranus hard Venus",
+"Saturn in house"
+]
+},
+"2015": {
+"sup": 1.81,
+"tst": 0.0,
+"chg": 1.46,
+"why": [
+"neptune soft Pluto",
+"pluto conj Venus",
+"neptune soft Venus",
+"uranus hard Venus"
+]
+},
+"2016": {
+"sup": 2.51,
+"tst": 0.0,
+"chg": 0.57,
+"why": [
+"neptune soft Pluto",
+"neptune soft Venus",
+"uranus conj Mars",
+"Jupiter soft Venus"
+]
+},
+"2017": {
+"sup": 3.76,
+"tst": 0.0,
+"chg": 1.12,
+"why": [
+"neptune soft Venus",
+"uranus conj Mars",
+"neptune soft Pluto",
+"Saturn soft Mars"
+]
+},
+"2018": {
+"sup": 2.28,
+"tst": 0.22,
+"chg": 0.73,
+"why": [
+"Jupiter in house",
+"neptune soft Venus",
+"uranus conj Mars",
+"Saturn soft Pluto"
+]
+},
+"2019": {
+"sup": 0.5,
+"tst": 0.56,
+"chg": 0.21,
+"why": [
+"Saturn conj Venus",
+"Jupiter soft Mars",
+"uranus conj Mars"
+]
+},
+"2020": {
+"sup": 1.27,
+"tst": 1.19,
+"chg": 1.58,
+"why": [
+"uranus hard Pluto",
+"Saturn hard Mars",
+"pluto hard Mars",
+"Jupiter hard Mars"
+]
+},
+"2021": {
+"sup": 1.57,
+"tst": 1.35,
+"chg": 2.27,
+"why": [
+"pluto hard Mars",
+"uranus soft Venus",
+"Saturn hard Pluto",
+"uranus hard Pluto"
+]
+},
+"2022": {
+"sup": 0.83,
+"tst": 0.06,
+"chg": 1.88,
+"why": [
+"pluto hard Mars",
+"uranus soft Venus",
+"uranus hard Pluto",
+"Saturn soft Mars"
+]
+},
+"2023": {
+"sup": 2.59,
+"tst": 0.0,
+"chg": 1.05,
+"why": [
+"pluto hard Mars",
+"Jupiter soft Venus",
+"Jupiter hard Pluto",
+"Saturn soft Mars"
+]
+},
+"2024": {
+"sup": 2.12,
+"tst": 0.0,
+"chg": 0.17,
+"why": [
+"Saturn soft Venus",
+"Saturn soft Pluto",
+"Jupiter hard Pluto",
+"pluto hard Mars"
+]
+},
+"2025": {
+"sup": 1.48,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"Jupiter hard Mars"
+]
+},
+"2026": {
+"sup": 1.06,
+"tst": 1.06,
+"chg": 0.0,
+"why": [
+"Saturn hard Venus",
+"Jupiter soft Mars"
+]
+},
+"2027": {
+"sup": 1.07,
+"tst": 1.14,
+"chg": 0.24,
+"why": [
+"Saturn conj Mars",
+"Jupiter soft Mars",
+"Saturn hard Venus",
+"pluto hard Pluto"
+]
+},
+"2028": {
+"sup": 1.3,
+"tst": 1.08,
+"chg": 0.97,
+"why": [
+"pluto hard Pluto",
+"Saturn hard Pluto",
+"Saturn soft Venus",
+"Saturn conj Mars"
+]
+},
+"2029": {
+"sup": 2.11,
+"tst": 0.33,
+"chg": 2.29,
+"why": [
+"pluto hard Pluto",
+"Jupiter in house",
+"neptune hard Venus",
+"Jupiter hard Mars"
+]
+},
+"2030": {
+"sup": 0.49,
+"tst": 0.0,
+"chg": 2.84,
+"why": [
+"pluto hard Pluto",
+"neptune hard Venus",
+"Jupiter in house"
+]
+},
+"2031": {
+"sup": 1.5,
+"tst": 0.0,
+"chg": 2.12,
+"why": [
+"neptune hard Venus",
+"pluto hard Pluto",
+"uranus soft Mars",
+"Jupiter soft Mars"
+]
+},
+"2032": {
+"sup": 1.54,
+"tst": 0.0,
+"chg": 0.73,
+"why": [
+"uranus soft Mars",
+"Jupiter hard Mars",
+"neptune hard Venus",
+"pluto hard Pluto"
+]
+},
+"2033": {
+"sup": 1.38,
+"tst": 0.27,
+"chg": 0.0,
+"why": [
+"uranus soft Mars",
+"Jupiter soft Mars",
+"Saturn soft Pluto",
+"Saturn hard Venus"
+]
+},
+"2034": {
+"sup": 1.36,
+"tst": 0.61,
+"chg": 0.54,
+"why": [
+"uranus soft Pluto",
+"uranus hard Venus",
+"Jupiter hard Venus",
+"Saturn hard Venus"
+]
+},
+"2035": {
+"sup": 2.03,
+"tst": 0.65,
+"chg": 1.38,
+"why": [
+"uranus hard Venus",
+"uranus soft Pluto",
+"neptune conj Mars",
+"Jupiter soft Venus"
+]
+}
+},
+"Work and reputation": {
+"2005": {
+"sup": 0.78,
+"tst": 0.62,
+"chg": 0.0,
+"why": [
+"Saturn in house",
+"pluto soft Sun"
+]
+},
+"2006": {
+"sup": 1.92,
+"tst": 0.33,
+"chg": 2.25,
+"why": [
+"pluto soft Sun",
+"uranus conj Mercury",
+"pluto hard MC",
+"Jupiter soft Mercury"
+]
+},
+"2007": {
+"sup": 2.16,
+"tst": 0.38,
+"chg": 2.43,
+"why": [
+"pluto hard MC",
+"pluto soft Sun",
+"uranus conj Mercury",
+"Jupiter hard Mercury"
+]
+},
+"2008": {
+"sup": 1.51,
+"tst": 0.27,
+"chg": 1.7,
+"why": [
+"pluto hard MC",
+"pluto soft Sun",
+"Jupiter soft Mercury",
+"neptune conj Sun"
+]
+},
+"2009": {
+"sup": 1.92,
+"tst": 0.89,
+"chg": 2.21,
+"why": [
+"neptune conj Sun",
+"neptune soft MC",
+"uranus hard MC",
+"Jupiter conj Sun"
+]
+},
+"2010": {
+"sup": 2.32,
+"tst": 0.7,
+"chg": 2.8,
+"why": [
+"neptune conj Sun",
+"neptune soft MC",
+"uranus hard MC",
+"Saturn hard MC"
+]
+},
+"2011": {
+"sup": 1.72,
+"tst": 0.0,
+"chg": 1.42,
+"why": [
+"neptune soft MC",
+"neptune conj Sun",
+"uranus hard MC",
+"Jupiter soft MC"
+]
+},
+"2012": {
+"sup": 2.62,
+"tst": 0.0,
+"chg": 0.16,
+"why": [
+"Saturn soft Sun",
+"Saturn soft MC",
+"neptune soft MC",
+"Jupiter hard Mercury"
+]
+},
+"2013": {
+"sup": 2.22,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"Jupiter in house",
+"pluto soft Mercury",
+"Saturn soft Mercury",
+"Jupiter hard Mercury"
+]
+},
+"2014": {
+"sup": 2.51,
+"tst": 0.28,
+"chg": 0.0,
+"why": [
+"pluto soft Mercury",
+"Jupiter in house",
+"Jupiter soft Mercury",
+"Saturn hard Sun"
+]
+},
+"2015": {
+"sup": 1.49,
+"tst": 0.43,
+"chg": 0.0,
+"why": [
+"pluto soft Mercury",
+"Saturn hard Sun"
+]
+},
+"2016": {
+"sup": 1.68,
+"tst": 1.41,
+"chg": 0.57,
+"why": [
+"Saturn hard Mercury",
+"pluto soft Mercury",
+"neptune conj Mercury",
+"Jupiter hard Mercury"
+]
+},
+"2017": {
+"sup": 2.5,
+"tst": 1.06,
+"chg": 1.38,
+"why": [
+"neptune conj Mercury",
+"uranus soft Sun",
+"uranus soft MC",
+"Saturn soft Sun"
+]
+},
+"2018": {
+"sup": 1.81,
+"tst": 0.0,
+"chg": 1.5,
+"why": [
+"neptune conj Mercury",
+"uranus soft MC",
+"uranus soft Sun",
+"Jupiter soft Mercury"
+]
+},
+"2019": {
+"sup": 2.06,
+"tst": 0.0,
+"chg": 0.71,
+"why": [
+"Saturn soft Mercury",
+"neptune conj Mercury",
+"Jupiter hard Mercury",
+"uranus soft MC"
+]
+},
+"2020": {
+"sup": 0.91,
+"tst": 0.0,
+"chg": 0.12,
+"why": []
+},
+"2021": {
+"sup": 2.83,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"uranus soft Mercury",
+"Jupiter conj Sun",
+"Jupiter soft MC"
+]
+},
+"2022": {
+"sup": 2.0,
+"tst": 0.5,
+"chg": 0.38,
+"why": [
+"uranus soft Mercury",
+"Jupiter hard MC",
+"Saturn conj Sun",
+"neptune hard MC"
+]
+},
+"2023": {
+"sup": 1.41,
+"tst": 0.27,
+"chg": 1.22,
+"why": [
+"neptune hard MC",
+"Jupiter soft Mercury",
+"uranus soft Mercury",
+"Saturn soft MC"
+]
+},
+"2024": {
+"sup": 0.67,
+"tst": 1.0,
+"chg": 2.42,
+"why": [
+"neptune hard MC",
+"uranus hard Sun",
+"Saturn conj Mercury",
+"Jupiter hard Mercury"
+]
+},
+"2025": {
+"sup": 1.82,
+"tst": 1.24,
+"chg": 1.58,
+"why": [
+"neptune hard MC",
+"Jupiter in house",
+"Saturn hard MC",
+"uranus hard Sun"
+]
+},
+"2026": {
+"sup": 1.78,
+"tst": 0.28,
+"chg": 0.67,
+"why": [
+"Jupiter in house",
+"uranus hard Sun",
+"Jupiter soft Mercury",
+"Jupiter hard Sun"
+]
+},
+"2027": {
+"sup": 1.76,
+"tst": 0.0,
+"chg": 0.0,
+"why": [
+"Saturn soft Sun",
+"Saturn soft MC",
+"Jupiter soft MC",
+"Jupiter hard Sun"
+]
+},
+"2028": {
+"sup": 0.89,
+"tst": 0.0,
+"chg": 0.85,
+"why": [
+"uranus hard Mercury",
+"Jupiter hard MC",
+"Saturn soft Sun",
+"Saturn soft MC"
+]
+},
+"2029": {
+"sup": 1.58,
+"tst": 0.5,
+"chg": 0.62,
+"why": [
+"uranus hard Mercury",
+"Jupiter soft Sun",
+"Jupiter soft MC",
+"Saturn hard Sun"
+]
+},
+"2030": {
+"sup": 0.86,
+"tst": 0.22,
+"chg": 0.53,
+"why": [
+"Jupiter hard Sun",
+"uranus hard Mercury",
+"Saturn hard Sun"
+]
+},
+"2031": {
+"sup": 2.31,
+"tst": 0.28,
+"chg": 0.67,
+"why": [
+"uranus soft Sun",
+"Jupiter soft Sun",
+"uranus conj MC",
+"Jupiter hard MC"
+]
+},
+"2032": {
+"sup": 0.65,
+"tst": 1.11,
+"chg": 0.61,
+"why": [
+"Saturn in house",
+"uranus soft Sun",
+"uranus conj MC",
+"Saturn hard Mercury"
+]
+},
+"2033": {
+"sup": 1.91,
+"tst": 1.32,
+"chg": 0.65,
+"why": [
+"Saturn in house",
+"uranus conj MC",
+"uranus soft Sun",
+"Jupiter soft MC"
+]
+},
+"2034": {
+"sup": 1.03,
+"tst": 0.81,
+"chg": 0.0,
+"why": [
+"Saturn in house",
+"Saturn soft Mercury"
+]
+},
+"2035": {
+"sup": 2.4,
+"tst": 0.49,
+"chg": 0.0,
+"why": [
+"Saturn in house",
+"uranus soft Mercury",
+"neptune soft Sun",
+"Jupiter soft Mercury"
+]
+}
+}
+}
