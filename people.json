@@ -1,5 +1,5 @@
 {
-  "stefan": {"name": "Stefan", "year": 1987, "month": 2, "day": 15, "hour": 20, "minute": 1,
+  "stefan": {"name": "Stefan", "year": 1987, "month": 2, "day": 15, "hour": 20, "minute": 10,
              "lat": 51.5074, "lng": -0.1278, "tz": "Europe/London", "birthplace": "London"},
   "mum":    {"name": "Mum", "year": 1953, "month": 5, "day": 3, "hour": 11, "minute": 30,
              "lat": 51.5074, "lng": -0.1278, "tz": "Europe/London", "birthplace": "London"}
