@@ -34,3 +34,5 @@ Python 3.13 cannot build pyswisseph, which is why setup pins 3.11.
 - Calendar months (December, January...), biggest events first, long arcs before the months.
 - Pressure scores are not happiness. Use areas.py (per life area + composite) for year comparisons, and calibrate against Stefan's real years.
 - Push back and stay objective; never just confirm what Stefan feels.
+
+- **Say retrograde and direct (Stefan, 30 Dec 2026).** Use the real terms for a planet's motion in every reading and reply. Never write "backward" or "forward".
