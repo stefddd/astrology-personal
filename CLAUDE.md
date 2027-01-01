@@ -51,3 +51,5 @@ Python 3.13 cannot build pyswisseph, which is why setup pins 3.11.
 
 Sources that can be read from the cloud: astrologyhub.com posts (full transcripts of his monthly and yearly forecasts, search "rick levine"), his Substack feed (ricklevineastrologer.substack.com/feed, latest 15 or so), The Astrology Podcast ep. 80 transcript. Not reachable: YouTube captions, Facebook (login), Patreon (paid), Kepler College 2027 forecast recording ($40). Check his dates against the ephemeris; spoken transcripts contain slips.
 Before each new reading or monthly update, read his newest Astrology Hub transcript and Substack post.
+- **Retrograde = louder and closer, and projected when suppressed** (his February 2026 talk). Say both the slowdown and the volume.
+Free videos on Kepler College's YouTube channel (captions only from a Mac): oBK97lgUqsA, YUkZywDUpkM (minor aspects), Q0IxulOYXXA (Leaders in Astrology), r4mZOlPG3oI (harmonic aspects), ssMyjTJwSUs (his Kepler story). His own January 2027 video: Ph7EzjashAk.
