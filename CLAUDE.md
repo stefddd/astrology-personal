@@ -53,3 +53,6 @@ Sources that can be read from the cloud: astrologyhub.com posts (full transcript
 Before each new reading or monthly update, read his newest Astrology Hub transcript and Substack post.
 - **Retrograde = louder and closer, and projected when suppressed** (his February 2026 talk). Say both the slowdown and the volume.
 Free videos on Kepler College's YouTube channel (captions only from a Mac): oBK97lgUqsA, YUkZywDUpkM (minor aspects), Q0IxulOYXXA (Leaders in Astrology), r4mZOlPG3oI (harmonic aspects), ssMyjTJwSUs (his Kepler story). His own January 2027 video: Ph7EzjashAk.
+
+## The reading voice Stefan picked (1 Jan 2027)
+"This is the part that feels best written, write like this for the rest." The sample is the "You" and "How you got here" sections of `reports/2027-tommy-sky-report.html`. Talk straight to the person in flowing paragraphs. Name what they do, then give the chart reason inside the same sentence (planet, sign, house and what that house covers). Say "I'd guess" or "I think" where the chart can't know. Show the hidden cost of each trait. No tables of houses, no beginner lessons, no "for example" lists, few comparisons. Broad sweep across years first, then zoom in.
