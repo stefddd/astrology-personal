@@ -34,5 +34,17 @@
   "lng": -2.148,
   "tz": "Europe/London",
   "birthplace": "Stourbridge"
+ },
+ "lizzy": {
+  "name": "Lizzy",
+  "year": 1973,
+  "month": 12,
+  "day": 20,
+  "hour": 17,
+  "minute": 30,
+  "lat": 51.145,
+  "lng": 0.324,
+  "tz": "Europe/London",
+  "birthplace": "Pembury"
  }
 }
